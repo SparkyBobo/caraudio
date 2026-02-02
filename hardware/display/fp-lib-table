@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "display")(type "KiCad")(uri "${KIPRJMOD}/footprints.pretty")(options "")(descr ""))
+  (lib (name "footprints")(type "KiCad")(uri "E:/OpenSource/caraudio/footprints")(options "")(descr ""))
+)
