@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "t-sense")(type "KiCad")(uri "${KIPRJMOD}/t-sense.kicad_sym")(options "")(descr ""))
+)
